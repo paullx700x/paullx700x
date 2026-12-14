@@ -1,17 +1,11 @@
-<sub>PORTFOLIO · BRAZIL</sub>
-
 # Paulo
 
-I'm an independent developer from Brazil. I work on scientific computing and build software that brings AI tools into everyday projects.
+I'm an independent developer from Brazil.
 
-## Selected work
+## Lampta
 
-**ORVETHRA · Scientific computing**  
-An experimental engine that looks for equations in numerical data and tests whether it can reuse a mathematical structure when the variables change. It runs locally on a CPU.
+A web platform for desktop and mobile with tools for research, study, and working with files. It also includes workspaces for building software, creating games, and hosting apps. These workspaces are at different stages of testing.
 
-**Lampta AI · Applied AI**  
-A web platform designed for desktop and mobile. It brings together a conversational assistant for research, study, and working with files, alongside dedicated workspaces for software development, game creation, and app hosting. I build the interface in React and TypeScript and the backend in Go. The workspaces are at different stages of testing.
+## What I'm working on
 
-## On my workbench
-
-I'm testing where equation discovery holds up on unfamiliar data and refining how Lampta AI handles research and project work on mobile.
+I'm testing how well equation discovery works on new data and improving Lampta's mobile experience.
